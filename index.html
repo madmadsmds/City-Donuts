@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>City Donuts Menu</title>
+        <style>
+            @font-face {
+                font-family: "Fraunces";
+                src: url(Fraunces-VariableFont_SOFT\,WONK\,opsz\,wght.ttf);
+            }
+            body {background-image: url(images/donut-background.jpg);
+                background-attachment: fixed;
+                background-position: center;
+                background-repeat: no-repeat;
+                font-family: "Fraunces", Georgia, "Times New Roman", Times, serif;
+                font-variant-ligatures: common-ligatures;
+            }
+            header, footer {text-align: center;
+                background-color: rgba(250, 235, 215, 0.85);
+                border: 4px solid rgb(0, 0, 0);
+                max-width: 45vw;
+                padding: 0.125in 0.25in 0.125in .25in;
+                margin: 7px auto;
+            }
+            a {text-decoration: none;
+                color: black;
+            }
+            h1, h2 {color: rgba(180, 89, 89, 1);
+                text-align: center;
+            }
+            h3 {color: rgba(55, 0, 0, 1);
+                text-align: center;                
+            }
+            .section {
+                background-color: rgba(250, 235, 215, 0.85);
+                border: 4px solid black;
+                max-width: 45vw;
+                padding: 0.125in 0.25in 0.125in .25in;
+                margin: 7px auto;
+            }
+            #lh, #contact {text-align: center;}
+            span {float: right;}
+            .details {text-align: center;}
+            .item {border-bottom: 2px dotted burlywood;
+            }
+            .copyright {text-align: center;
+                font-size: x-small;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1 id="top">City Donuts</h1>
+            <h2 style="color: rgba(55, 0, 0, 1);">Welcome!</h2>
+            <p><a href="#lh">Location & Hours</a> | <a href="#menu">Menu</a> | <a href="#contact">Contact Us</a></p>
+        </header>
+        <main>
+            <div id="lh" class="section">
+                <h2>Location & Hours</h2>
+                <h3>Location</h3>
+                <p>2245 19th St, Lubbock, TX 79401</p>
+                <div class="maps">
+                    <a href="https://maps.app.goo.gl/UfoEesxKuq3e29Hg9" target="_blank"><img src="images/google-maps.png" alt="Google Maps Icon"></a>
+                    <a href="https://beta.maps.apple.com/?auid=6356669066623784336&lsp=9902" target="_blank"><img src="images/apple-maps.png" alt="Apple Maps Icon"></a>
+                </div>
+                <h3>Hours</h3>
+                <p>Every Day 6 AM to 1 PM</p>
+            </div>
+            <div id="menu" class="section">
+                <h1>Menu</h1>
+                <p class="details"><a href="#dn">Donuts</a> | <a href="#bf">Breakfast</a> | <a href="#dr">Drinks</a></p>
+                <div id="dn" class="menu">
+                    <h2>Donuts</h2>
+
+                    <h3>Glazed Donuts</h3>
+                    <p class="details"><em>Glazed / Iced</em></p>
+                    <p class="item">Each <span>$0.80</span></p>
+                    <p class="item">Half-Dozen <span>$4.75</span></p>
+                    <p class="item">Dozen <span>$8.00</span></p>
+
+                    <h3>Filled Donuts</h3>
+                    <p class="details"><em>Strawberry / Lemon / Bavarian Cream</em></p>
+                    <p class="item">Each <span>$1.50</span></p>
+                    <p class="item">Half-Dozen <span>$8.00</span></p>
+                    <p class="item">Dozen <span>$15.00</span></p>
+
+                    <h3>Cake Donuts</h3>
+                    <p class="details"><em>Plain / Chocolate / Iced / Blueberry / Old-Fashion</em></p>
+                    <p class="item">Each <span>$0.80</span></p>
+                    <p class="item">Half-Dozen <span>$4.75</span></p>
+                    <p class="item">Dozen <span>$8.00</span></p>
+                    
+                    <h3>Mixed Dozens</h3>
+                    <p class="item">Half Filled, Half Glazed <span>$12.50</span></p>
+                    <p class="item">Half Cake, Half Glazed <span>$8.00</span></p>
+
+                    <h3>Donut Holes</h3>
+                    <p class="item">Plain Dozen<span>$1.90</span></p>
+                    <p class="item">Iced Dozen<span>$3.00</span></p>
+                </div>
+
+                <div id="bf" class="menu">
+                    <h2>Breakfast</h2>
+
+                    <h3>Kolaches</h3>
+                    <p class="details"><strong>Small</strong></p>
+                    <p class="details"><em>Sausage / Sausage & Cheese</em></p>
+                        <p class="item">Each <span>$1.30</span></p>
+                        <p class="item">Half-Dozen <span>$7.75</span></p>
+                        <p class="item">Dozen <span>$14.00</span></p>
+                    <p class="details"><strong>Large</strong></p>
+                    <p class="details"><em>Sausage & Cheese / Spicy Sausage & Cheese</em></p>
+                        <p class="item">Each <span>$2.30</span></p>
+                        <p class="item">Half-Dozen <span>$13.75</span></p>
+                        <p class="item">Dozen <span>$16.00</span></p>
+
+                    <h3>Crossoints</h3>
+                    <p class="item">Sausage & Cheese <span>$3.75</span></p>
+
+                    <h3>Desserts</h3>
+                    <p class="details"><em>Cinnamon Rolls / Cinnamon Twists / Filled Bars / Apple Fritters</em></p>
+                    <p class="item">Each <span>$1.70</span></p>
+                    <p class="item">Half-Dozen <span>$9.00</span></p>
+                    <p class="item">Dozen <span>$17.00</span></p>
+                </div>
+
+                <div id="dr" class="menu">
+                    <h2>Drinks</h2>
+
+                    <h3>Juice</h3>
+                    <p class="item">All Flavors <span>$2.15</span></p>
+
+                    <h3>Milk</h3>
+                    <p class="item">Half Pint <span>$1.50</span></p>
+                    <p class="item">Pint <span>$2.15</span></p>
+
+                    <h3>Hot Drinks</h3>
+                    <p class="item">Cappucino, Coffee, or Hot Chocolate <span>$1.99</span></p>
+                    
+                    <h3>Fountain Drinks</h3>
+                    <p class="item">Small <span>$1.89</span></p>
+                    <p class="item">Large <span>$1.99</span></p>
+                </div>
+            </div>
+
+            <div id="contact" class="section">
+                <h2>Contact Us</h2>
+                <h3>Phone</h3>
+                <p><a href="tel:(806) 747-4450">(806) 747-4450</a></p>
+                <h3>Socials</h3>
+                <a href="https://www.facebook.com/citydonutsLubbock" target="_blank"><img src="images/facebook.png" alt="Facebook Icon"></a>
+                <a href="https://www.instagram.com/citydonutslubbock/" target="_blank"><img src="images/instagram.png" alt="Instagram Icon"></a>
+                <p><small><a href="#top">Top of Page</a> | <a href="#menu">Menu</a></small></p>
+                <p class="copyright">Copyright &copy; 2025 Madeleine Dyal. All rights reserved.</p>
+            </div>
+        </main>
+    </body>
+</html>
